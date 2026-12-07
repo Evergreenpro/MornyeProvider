@@ -11,6 +11,7 @@
 /.kotlin/sessions
 /.kotlin/errors
 /.idea/pandoc.xml
+/mornye-release-apks
 
 .DS_Store
 /build

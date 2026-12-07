@@ -1,5 +1,27 @@
-<!--suppress ALL -->
+# MornyeProvider
+<div align="left">
+<a href="https://t.me/Ashtonlezz" target="_blank">
+  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
+</div>
+The LyricProvider for [Mornye](github.com/mornyeapp/Mornye/) used by [Lyricon](https://github.com/tomakino/lyricon/)
 
-# Mornye LyricProvider for Lyricon
+## Requirements
 
-Download Lyricon: https://github.com/tomakino/lyricon/releases/
+- [Lyricon](https://github.com/tomakino/lyricon/) installed
+
+## Recommended
+
+- Use [Iconify](https://github.com/Mahmud0808/Iconify/) to turn on Dual Statusbar
+
+## Install
+
+1. Install the APK and enable Mornye Provider in your Xposed manager.
+2. Make sure Mornye is in scope.
+3. Force stop Mornye and reopen it.
+4. Enjoy!
+
+
+## Credits
+- [Lyricon](https://github.com/tomakino/lyricon/) by Tomakino (Apache 2.0)
+- [LyricProvider](https://github.com/tomakino/LyricProvider) by Tomakino (Apache 2.0)
