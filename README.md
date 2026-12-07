@@ -1,3 +1,5 @@
 <!--suppress ALL -->
 
-# LyricProvider for Mornye
+# Mornye LyricProvider for Lyricon
+
+Download Lyricon: https://github.com/tomakino/lyricon/releases/
