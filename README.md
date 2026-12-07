@@ -5,7 +5,7 @@
 </a>
 </div>
 
-The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Lyricon](https://github.com/tomakino/lyricon/)
+\nThe LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Lyricon](https://github.com/tomakino/lyricon/)
 
 ## Requirements
 
