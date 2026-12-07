@@ -18,7 +18,7 @@ The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Ly
 
 ## Install
 
-1. Install the APK and enable Mornye Provider in your Xposed manager.
+1. Install the [APK](https://github.com/Evergreenpro/MornyeProvider/releases/latest/download/mornye-release.apk) and enable Mornye Provider in your Xposed manager.
 2. Make sure Mornye is in scope.
 3. Force stop Mornye and reopen it.
 4. Enjoy!
