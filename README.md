@@ -42,6 +42,7 @@
 | [Symfonium](https://symfonium.app)                                       | `symfonium`     | 支持普通歌词/逐字歌词                     |
 | [Splayer Android](https://github.com/SPlayer-Dev/SPlayer-for-Android/)   | `splayer`       | 支持普通歌词/逐字歌词                     |
 | [RetroMusicPlayer](https://github.com/RetroMusicPlayer/RetroMusicPlayer) | `retro`         | 支持普通歌词/逐字歌词                     |
+| [Mornye](https://github.com/mornyeapp/Mornye)                            | `mornye`        | 读取歌曲内嵌歌词（含 .mlrc/.lrc），用罗马音替换原文；解析与罗马音移植自 Mornye |
 
 ### 通用/特殊模块
 

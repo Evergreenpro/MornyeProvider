@@ -31,7 +31,7 @@ jobs:
 
     env:
       BUILD_TYPE: ${{ inputs.build-type || 'release' }}
-      GRADLE_TASK: ${{ (inputs.build-type || 'release') == 'release' && 'assembleRelease' || 'assembleDebug' }}
+      GRADLE_TASK: ${{ (inputs.build-type || 'release') == 'release' && ':platform:mornye:assembleRelease' || ':platform:mornye:assembleDebug' }}
 
     steps:
       - name: 检出代码
@@ -59,15 +59,15 @@ jobs:
       - name: 解码并校验证书
         #if: ${{ env.BUILD_TYPE == 'release' }}
         env:
-          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
-          KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.ALIAS }}
+          SIGNING_KEY: ${{ secrets.KEYSTORE }}
+          KEY_STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          : "${SIGNING_KEY:?缺少 GitHub Secret：SIGNING_KEY}"
-          : "${KEY_STORE_PASSWORD:?缺少 GitHub Secret：KEY_STORE_PASSWORD}"
-          : "${KEY_ALIAS:?缺少 GitHub Secret：ALIAS}"
+          : "${SIGNING_KEY:?缺少 GitHub Secret：KEYSTORE}"
+          : "${KEY_STORE_PASSWORD:?缺少 GitHub Secret：KEYSTORE_PASSWORD}"
+          : "${KEY_ALIAS:?缺少 GitHub Secret：KEY_ALIAS}"
           : "${KEY_PASSWORD:?缺少 GitHub Secret：KEY_PASSWORD}"
 
           printf '%s' "$SIGNING_KEY" | base64 --decode > "$GITHUB_WORKSPACE/release.jks"
@@ -87,8 +87,8 @@ jobs:
             --build-cache --continue --stacktrace
         env:
           RELEASE_STORE_FILE: ${{ github.workspace }}/release.jks
-          RELEASE_STORE_PASSWORD: ${{ env.BUILD_TYPE == 'release' && secrets.KEY_STORE_PASSWORD || '' }}
-          RELEASE_KEY_ALIAS: ${{ env.BUILD_TYPE == 'release' && secrets.ALIAS || '' }}
+          RELEASE_STORE_PASSWORD: ${{ env.BUILD_TYPE == 'release' && secrets.KEYSTORE_PASSWORD || '' }}
+          RELEASE_KEY_ALIAS: ${{ env.BUILD_TYPE == 'release' && secrets.KEY_ALIAS || '' }}
           RELEASE_KEY_PASSWORD: ${{ env.BUILD_TYPE == 'release' && secrets.KEY_PASSWORD || '' }}
 
       - name: 收集 APK 到统一目录
