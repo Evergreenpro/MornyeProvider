@@ -7,6 +7,11 @@ The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Ly
 </a>
 </div>
 
+<p align="center">
+  <img src="resources/Preview.mp4" alt="Preview" width="540"/>
+</p>
+
+
 ## Requirements
 
 - Xposed Manager
