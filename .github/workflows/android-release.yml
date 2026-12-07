@@ -35,7 +35,7 @@ jobs:
 
     steps:
       - name: 检出代码
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@v4
         with:
           fetch-depth: 1
 
@@ -126,7 +126,7 @@ jobs:
 
       - name: 上传 APK 制品
         if: ${{ success() }}
-        uses: actions/upload-artifact@v7.0.2
+        uses: actions/upload-artifact@v4
         with:
           name: ${{ env.BUILD_TYPE }}-apks
           path: collected-apks/
