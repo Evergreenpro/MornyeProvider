@@ -13,7 +13,7 @@ android {
     namespace = "com.evergreenpro.mornyeprovider"
 
     defaultConfig {
-        applicationId = "com.evergreenpro.mornyeprovider"
+        applicationId = "io.github.evergreenpro.mornyeprovider"
         versionCode = 1
         versionName = "1.0.0"
     }
