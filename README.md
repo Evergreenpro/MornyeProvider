@@ -9,7 +9,8 @@ The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Ly
 
 ## Requirements
 
-- [Lyricon](https://github.com/tomakino/lyricon/) installed
+- Xposed Manager
+- [Lyricon](https://github.com/tomakino/lyricon/) setup
 
 ## Recommended
 
