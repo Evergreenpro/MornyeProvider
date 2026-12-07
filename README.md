@@ -8,8 +8,9 @@ The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Ly
 </div>
 
 <p align="center">
-  <video src="resources/Preview.mp4" width="540" controls autoplay loop muted></video>
+  <img src="resources/Preview.gif" alt="Preview" width="540"/>
 </p>
+
 
 ## Requirements
 
