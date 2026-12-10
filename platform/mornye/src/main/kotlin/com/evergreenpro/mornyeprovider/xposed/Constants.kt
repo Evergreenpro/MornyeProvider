@@ -20,8 +20,9 @@ object Constants {
     const val EXTRA_SOURCE: String = "source"
     const val EXTRA_RESOLVED_SOURCE: String = "resolvedSource"
 
-    /** 简单的音符图标。 */
+    /** Mornye 的标志（来自 Mornye 仓库 logo.svg 的路径）；想换颜色改 stroke。 */
     const val ICON: String =
-        "<svg viewBox=\"0 0 24 24\" width=\"64\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\">" +
-                "<path fill=\"#444444\" d=\"M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z\"/></svg>"
+        "<svg viewBox=\"20 18 60 60\" width=\"64\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\">" +
+                "<path d=\"M50 27V68M38 57L50 69L62 57M35 36V46M65 36V46\" fill=\"none\" stroke=\"#2AA7A3\" " +
+                "stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
 }
