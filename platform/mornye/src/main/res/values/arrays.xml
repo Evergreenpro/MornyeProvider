@@ -4,6 +4,8 @@
     <string-array name="xposed_scope">
         <item>com.zarz.mornye</item>
         <item>com.zarz.mornye.debug</item>
+        <item>com.evergreenpro.mornyenext</item>
+
     </string-array>
 
     <string-array name="lyricon_module_tags" />

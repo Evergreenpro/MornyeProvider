@@ -12,7 +12,7 @@ import com.highcapable.yukihookapi.hook.xposed.YukiHookXposedModule
 
 @YukiHookLibXposedEntry(
     targetApiVersion = 101,
-    scope = ["com.zarz.mornye", "com.zarz.mornye.debug"],
+    scope = ["com.zarz.mornye", "com.zarz.mornye.debug", "com.evergreenpro.mornyenext"],
     staticScope = true
 )
 /** Xposed 模块入口。 */
@@ -22,6 +22,7 @@ open class HookEntry : YukiHookXposedModule {
         YukiHook.encase {
             loadApp(Constants.MORNYE_PACKAGE_NAME, MornyeHooker())
             loadApp(Constants.MORNYE_DEBUG_PACKAGE_NAME, MornyeHooker())
+            loadApp(Constants.MORNYE_NEXT_PACKAGE_NAME, MornyeHooker())
         }
     }
 

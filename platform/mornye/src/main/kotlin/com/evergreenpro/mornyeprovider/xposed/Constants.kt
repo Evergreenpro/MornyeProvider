@@ -13,6 +13,7 @@ object Constants {
     /** Mornye 正式版与 debug 版（applicationIdSuffix = ".debug"）。 */
     const val MORNYE_PACKAGE_NAME: String = "com.zarz.mornye"
     const val MORNYE_DEBUG_PACKAGE_NAME: String = "com.zarz.mornye.debug"
+    const val MORNYE_NEXT_PACKAGE_NAME: String = "com.evergreenpro.mornyenext"
 
     const val LOG_TAG: String = "MornyeProvider"
 
